@@ -1,6 +1,8 @@
-Please note that release builds are performed with the script located at `ci_cd/build.sh`
-- The `ci_cd/build.sh` scripts invokes other shell scripts with a combination of `podman`, `qemu-user-static` and other utilities
-- The release builds run inside an Ubuntu Linux virtual machine
+Please note that release builds are performed with the script located at [ci_cd/build.sh](https://github.com/rimerosolutions/entrusted/blob/main/ci_cd/build.sh)
+- The `ci_cd/build.sh` scripts invokes other shell scripts
+  - It requires `podman`, `qemu-user-static` and other utilities
+  - The scripts assumes a "real" Linux environment (i.e. not tested on Cygwin, WSL or similar)
+- The release builds run inside an Ubuntu Linux virtual machine (amd64 box)
 
 # Software Dependencies
 
