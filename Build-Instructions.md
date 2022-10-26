@@ -7,6 +7,7 @@ Please note that release builds are performed with the script located at [ci_cd/
 # Software Dependencies
 
 Because the software is written in Rust, you'll first need [Rust installed](https://www.rust-lang.org/tools/install) on your machine.
+
 A container solution ([Docker](https://docs.docker.com/get-docker/) or [Podman](https://podman.io/getting-started/installation) or [Lima](https://github.com/lima-vm/lima)) should also be installed for building the "sandbox" container image.
 
 ## Linux dependencies
@@ -49,7 +50,6 @@ apt install -y libjpeg62-turbo-dev \
 
 You'll likely need to install [Xcode](https://developer.apple.com/xcode/) and its [command-line tools](https://www.freecodecamp.org/news/install-xcode-command-line-tools/).
 
-
 # Components Builds
 
 Software components can be found inside the `app` folder of the project.
@@ -88,10 +88,14 @@ cargo build --features=gui
 
 ## entrusted-webserver
 
+At runtime, the `entrusted-webserver` binary expects the `entrusted-cli` program to be available in your `PATH` environment variable.
+- You'll need to build the `enrusted-client` first
+- And then hen place the command-line client in the directory of your choosing (in the `PATH`)
+
 This is a standard build with `cargo build`.
 
-Once built, the `entrusted-webserver` binary expects the `entrusted-cli` program to be available in your `PATH` environment variable.
-
 ## entrusted-webclient
+
+At runtime, the `entrusted-webclient` expects the `entrusted-webserver` to be deployed and running "somewhere on the network".
 
 This is a standard build with `cargo build`.
