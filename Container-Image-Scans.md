@@ -1,8 +1,11 @@
-The "sandbox" provided by the container solution (Podman, Docker or Lima) need to be kept up to date as often as possible in order to mitigate security risks.
+The container image running inside the "sandbox solution" (Docker, Podman or Lima) needs to be protected:
+* Coding practices
+* Dockerfile security guidelines
+* Software dependencies,
+* Bundled Linux packages versions
+* etc. 
 
-For "Entrusted" itself, the `entrusted-container` component is "the document sanitizer", running within the sandbox.
-- It is important to keep "the document sanitizer" as secure as possible
-- When vulnerabilities are found, impacts need to be assessed as well as opportunities to release patches
+TL;DR: This page is about container image vulnerability scans that impacts mostly _Bundled Linux packages versions_.
 
 # Approach
 
