@@ -89,7 +89,7 @@ cargo build --features=gui
 ## entrusted-webserver
 
 At runtime, the `entrusted-webserver` binary expects the `entrusted-cli` program to be available in your `PATH` environment variable.
-- You'll need to build the `enrusted-client` first
+- You'll need to build the `entrusted-client` first
 - And then hen place the command-line client in the directory of your choosing (in the `PATH`)
 
 This is a standard build with `cargo build`.
