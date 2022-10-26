@@ -2,11 +2,11 @@ The "sandbox" provided by the container solution (Podman, Docker or Lima) need t
 
 For "Entrusted" itself, the `entrusted-container` component is "the document sanitizer", running within the sandbox.
 - It is important to keep "the document sanitizer" as secure as possible
-- When vulnerabilities are found inside the container image of "the document sanitizer", impacts need to be assessed as well as opportunities to release patches
+- When vulnerabilities are found, impacts need to be assessed as well as opportunities to release patches
 
 # Approach
 
-[Trivy](https://trivy.dev/) from [Aqua Security](https://www.aquasec.com/) is a decent tool for finding container vulnerabilities.
+[Trivy](https://trivy.dev/) from [Aqua Security](https://www.aquasec.com/) is a decent tool for finding container image vulnerabilities.
 
 Below is an example of how `Trivy` can be run.
 
