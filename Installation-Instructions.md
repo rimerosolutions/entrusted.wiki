@@ -11,7 +11,7 @@ Unless you use the live CD, you must install a container solution
 
 # Installation on Linux
 
-[Fuse](https://www.kernel.org/doc/html/latest/filesystems/fuse.html) is required under Linux, it's often installed by default on most Linux distributions nowadays (`fuse` package).
+[Fuse](https://www.kernel.org/doc/html/latest/filesystems/fuse.html) is required under Linux, it's often installed by default on most Linux distributions nowadays (`fuse` package). Fuse is needed because the graphical user interface program is packaged as an [AppImage](https://appimage.org/).
 
 ## Tar Archive
 
@@ -37,6 +37,10 @@ The RPM package contains the graphical and command-line interface programs (`ent
 ```
 sudo dnf install ./entrusted-linux-<arch>-<version>.rpm
 ```
+
+## Flatpak
+
+Please checkout the [axtloss flatpaks](https://github.com/axtloss/flatpaks) project page.
 
 # Installation on Mac OS
 
