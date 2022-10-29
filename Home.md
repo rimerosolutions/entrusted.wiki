@@ -17,5 +17,6 @@ The following file types can be processed with `Entrusted`:
 
 # Presentation and Demo
 
-* PDF slides: TBD
-* Youtube video: TBD
+* PDF slides: [entrusted_document_sanitizer.pdf](https://github.com/rimerosolutions/entrusted/files/9892585/entrusted_document_sanitizer.pdf)
+
+* Youtube video: https://www.youtube.com/watch?v=InEsPLyFsKQ
