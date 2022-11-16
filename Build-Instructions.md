@@ -1,3 +1,5 @@
+*NOTE*: This page will probably disappear later and be part of the *docs* folder at the root of the git repository. I haven't had time to build a new virtual machine for ensuring fully repeatable steps (maybe Ansible scripts with few popular Linux distro options later?)
+
 Please note that release builds are performed with the script located at [ci_cd/build.sh](https://github.com/rimerosolutions/entrusted/blob/main/ci_cd/build.sh)
 - The `ci_cd/build.sh` scripts invokes other shell scripts
   - It requires `podman`, `qemu-user-static` and other utilities
