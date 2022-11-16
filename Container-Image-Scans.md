@@ -1,11 +1,11 @@
 The container image running inside the "sandbox solution" (Docker, Podman or Lima) needs to be protected:
 * Coding practices
 * Dockerfile security guidelines
-* Software dependencies,
+* Software dependencies
 * Bundled Linux packages versions
 * etc. 
 
-TL;DR: This page is about container image vulnerability scans that impacts mostly _Bundled Linux packages versions_.
+TL;DR: This page is about container image vulnerability scans, those vulnerabilities are usually related to software libraries.
 
 # Approach
 
