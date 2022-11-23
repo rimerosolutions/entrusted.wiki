@@ -25,6 +25,12 @@ The results will be published on this page in the [assessments section](#assessm
 
 # Assessments 
 
+## entrusted-container 0.2.6
+
+The report below was generated on `2022-11-22` with `Trivy`.
+
+[entrusted_container_0.2.6.20221122.log](https://github.com/rimerosolutions/entrusted/files/10072650/entrusted_container_0.2.6.20221122.log)
+
 ## entrusted-container 0.2.5
 
 The report below was generated on `2022-10-25` with `Trivy`.
