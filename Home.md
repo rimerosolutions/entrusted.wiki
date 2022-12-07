@@ -14,6 +14,7 @@ The following file types can be processed with `Entrusted`:
 - Text Documents (.rtf, .doc, .docx, .odt)
 - Spreadsheets (.xls, .xlsx, .ods)
 - Presentations (.ppt, .pptx, .odp)
+- PDF files (.pdf)
 
 # Presentation and Demo
 
