@@ -30,7 +30,7 @@ Musl-based Linux distributions such as Alpine appear to generaly be easier on bo
 * Processing the Void Linux handbook (PDF format) takes roughly ~28-30 seconds with Debian Bullseye
 * This is equivalent to 34-29 seconds with Alpine Linux (3.16)
 
-# Image size
+## Image size
 
 It feels easier to also trim down the size of container images with Glibc-based distributions, as soon as you're doing dynamic linking with several "non-trivial" dependencies. 
 
