@@ -28,7 +28,7 @@ Musl-based Linux distributions such as Alpine appear to generaly be easier on bo
 
 `Glibc` based distributions appear to run "faster" (Debian vs. Alpine). 
 * Processing the Void Linux handbook (PDF format) takes roughly ~28-30 seconds with Debian Bullseye
-* This is equivalent to 34-29 seconds with Alpine Linux (3.16)
+* This is equivalent to 34-39 seconds with Alpine Linux (3.16)
 
 ## Image size
 
