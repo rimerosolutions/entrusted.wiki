@@ -8,7 +8,7 @@ Few ongoing research activities with no particular timelines, unless some of the
   - [gVisor](https://gvisor.dev/)
 - Current Assessments
   - This is **EXTREMELY** slow
-    - By "extremly", we mean at least 5 times slower on let's say PDF documents with 100+ pages
+    - By "extremely", we mean at least 5 times slower on let's say PDF documents with 100+ pages
     - This would be only valuable to very specific individuals, preferrably with very fast machines too
     - This was never tested with custom `seccomp` profiles, and that might even be "way slower"...
   - With Podman, it requires [disabling cgroups with a flag](https://github.com/google/gvisor/issues/311)
