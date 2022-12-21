@@ -11,6 +11,8 @@ TL;DR: This page is about container image vulnerability scans, those vulnerabili
 
 [Trivy](https://trivy.dev/) from [Aqua Security](https://www.aquasec.com/) is a decent tool for finding container image vulnerabilities.
 
+**TODO**, need another tool to balance the information reported (or missed) by `Trivy`.
+
 Below is an example of how `Trivy` can be run.
 
 ```
@@ -24,6 +26,12 @@ Between each release, dated vulnerability assessments will be performed against 
 The results will be published on this page in the [assessments section](#assessments).
 
 # Assessments 
+
+## entrusted-container 0.3.0
+
+The report below was generated on `2022-12-21` with `Trivy`.
+
+[entrusted_container_0.3.0.20221221.log](https://github.com/rimerosolutions/entrusted/files/10279426/entrusted_container_0.3.0.20221221.log)
 
 ## entrusted-container 0.2.6
 
