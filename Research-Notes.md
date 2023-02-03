@@ -1,5 +1,7 @@
 Few ongoing research activities with no particular timelines, unless some of the topics contribute to a release.
 
+**The main research activity is Flatpak builds and related packaging.**
+
 ### Overview
 
 Following the [Building your first Flatpak](https://docs.flatpak.org/en/latest/first-build.html) guide straightforward
