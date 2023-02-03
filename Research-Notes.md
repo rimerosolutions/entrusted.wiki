@@ -1,43 +1,30 @@
 Few ongoing research activities with no particular timelines, unless some of the topics contribute to a release.
 
-# Container Security Platform
+### Overview
 
-- Rationale
-  - Increased security for the Live CD ISO image
-- Options considered
-  - [gVisor](https://gvisor.dev/)
-- Current Assessments
-  - This is **EXTREMELY** slow
-    - By "extremely", we mean at least 5 times slower on let's say PDF documents with 100+ pages
-    - This would be only valuable to very specific individuals, preferrably with very fast machines too
-    - This was never tested with custom `seccomp` profiles, and that might even be "way slower"...
-  - With Podman, it requires [disabling cgroups with a flag](https://github.com/google/gvisor/issues/311)
-- Current Decision: Casually monitor gVisor development, not a priority at this time
+Following the [Building your first Flatpak](https://docs.flatpak.org/en/latest/first-build.html) guide straightforward
 
-# Using GitHub actions for CI/CD
+* Install dependencies (`flatpak` and `flatpak-builder` with `dnf` on Fedora)
+* Create a YAML manifest (maybe switch to JSON instead, are there tooling limitations for YAML?)
+* Produce the main binaries of the application
+* Build the application with `flatpak-builder`
+* Test the build with `flatpak run`
 
-Since the early days of `Entrusted` the CI/CD pipeline has been hosted on local infrastructure (Ubuntu virtual machine).
-* Lack of familiarity with GitHub actions
-* Outdated experience with other Open Source managed options for CI/CD (Travis CI, Circle CI, etc.)
-* Desire not to spend too much time figuring out the constraints of a given platform
+### Required Flatpak sources
 
-## CI/CD jobs
+- The GUI application (`entrusted-gui` program as regular application, instead of the AppImage)
+- The sanitizer program running inside container solutions (`entrusted-container`)
+- A subset of LibreOffice to convert Office documents to PDF
+- A subset of Tesseract for searchable PDF results
 
-* Container image: The "sandbox" container image for both `amd64` and `arm64`.
-* Main Binaries: CLI and Desktop and Web interfaces, remote Web interface client (CLI application). This is for both `amd64` and `arm64` except for Windows which is `amd64-only` (cross-compilation options...).
-* Live CDs: This is for both `amd64` and `arm64`
+### Current Questions
 
-## Current challenges
-Most aspects have been figured out so far, except for the Live CD creation which is still work in progress (`amd64` and `arm64` ISO images).
-- Existing shell scripts require some rethinking for parameterization
-- There are couple of permission denied errors: Need to account for Github actions runner characteristics (current user, current filesystem permissions, etc.)
-
-## Potential annoyances going forward
-
-If GitHub deprecates support for dated operating systems versions (i.e. Mac OS) is could have immediate impacts on OS version compatibility. As of now it's easier to use Github existing Mac OS runners in place of build containers (faster builds, other technical challenges while cross-compiling on Github actions...)
-
-
-
+* How to bundle a subset of LibreOffice?
+* How to bundle a subset of Tesseract?
+* How do we ensure that `entrusted-container` is linked against the proper LibreOffice and Tesseract libraries?
+  * Are we forced to build `entrusted-container` as part of the Flatpak installation?
+  * Or can we compile ahead of time `entrusted-container` and copy its container dependencies to a tar file and then extract it inside the Flatpak??
+ 
 
 
 
