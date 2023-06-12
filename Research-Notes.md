@@ -1,10 +1,14 @@
 Few ongoing research activities with no particular timelines, unless some of the topics contribute to a release.
 
-**The main research activity is Flatpak builds and related packaging.**
+## Local release pipeline improvements
+
+Need to see if it's possible to fully bootstrap builds inside `podman`, especially the Live CD build process.
+
+## Flatpak
 
 ### Overview
 
-Following the [Building your first Flatpak](https://docs.flatpak.org/en/latest/first-build.html) guide straightforward
+Following the [Building your first Flatpak](https://docs.flatpak.org/en/latest/first-build.html) guide
 
 * Install dependencies (`flatpak` and `flatpak-builder` with `dnf` on Fedora)
 * Create a YAML manifest (maybe switch to JSON instead, are there tooling limitations for YAML?)
