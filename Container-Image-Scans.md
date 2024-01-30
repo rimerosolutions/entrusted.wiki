@@ -33,7 +33,7 @@ The results will be published on this page in the [assessments section](#assessm
 
 ## entrusted-container 0.3.2
 
-The report below was generated on `2024-01-39` with `Trivy`.
+The report below was generated on `2024-01-30` with `Trivy`.
 
 [entrusted_container_0.3.2.20240130.log](https://github.com/rimerosolutions/entrusted/files/14103883/entrusted_container_0.3.2.20240130.log)
 
